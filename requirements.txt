@@ -1,0 +1,2 @@
+pygame>=2.1.0
+# If you need a specific Python version, ensure your environment uses Python 3.10+ or 3.11
